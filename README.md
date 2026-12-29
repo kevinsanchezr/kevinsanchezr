@@ -2,7 +2,9 @@
 <h3 align="center">Neuroengineer & HealthTech Builder</h3>
 
 <p align="center">
-  <a href="https://kevinsanchezr.com">🌐 Portafolio</a>
+  <a href="https://kevinsanchezr.com">
+    <img src="https://img.shields.io/badge/Portafolio-111111?style=flat-square&amp;logo=data:image/svg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIxLjgiPjxjaXJjbGUgY3g9IjEyIiBjeT0iMTIiIHI9IjEwLjgiLz48ZWxsaXBzZSBjeD0iMTIiIGN5PSIxMiIgcng9IjUiIHJ5PSIxMC44Ii8%2BPHBhdGggZD0iTTEgMTJoMjJNMyA2LjVoMThNMyAxNy41aDE4Ii8%2BPC9zdmc%2B" alt="Portafolio" />
+  </a>
   <a href="https://linkedin.com/in/kevinsanchezr">
     <img src="https://img.shields.io/badge/LinkedIn-111111?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
