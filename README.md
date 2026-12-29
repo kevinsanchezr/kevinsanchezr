@@ -2,9 +2,7 @@
 <h3 align="center">Neuroengineer & HealthTech Builder</h3>
 
 <p align="center">
-  <a href="https://kevinsanchezr.com">
-    <img src="https://shields.io" alt="Portfolio" />
-  </a>
+  <a href="https://kevinsanchezr.com">🌐 Portafolio</a>
   <a href="https://linkedin.com/in/kevinsanchezr">
     <img src="https://img.shields.io/badge/LinkedIn-111111?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
