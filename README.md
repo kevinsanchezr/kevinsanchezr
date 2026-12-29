@@ -2,7 +2,7 @@
 <h3 align="center">Neuroengineer & HealthTech Builder</h3>
 
 <p align="center">
-  <a href="https://www.digital-health.company/">
+  <a href="https://kevinsanchezr.com/">
     <img src="https://img.shields.io/badge/digital--health.company-111111?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" />
   </a>
   <a href="https://linkedin.com/in/kevinsanchezr">
