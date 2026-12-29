@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://kevinsanchezr.com">
-    <img src="./assets/portafolio.png" alt="Portafolio de Kevin Sánchez" width="600" />
+    <img src="https://shields.io" alt="Portafolio" />
   </a>
   <a href="https://linkedin.com/in/kevinsanchezr">
     <img src="https://img.shields.io/badge/LinkedIn-111111?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
